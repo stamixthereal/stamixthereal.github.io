@@ -1,0 +1,14 @@
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Content-Security-Policy: default-src 'none'; style-src 'sha256-BNfyyH3QTBsMU0fWzY0eOTey4Ja/0Y8YPih8mxK2cWg=' 'sha256-1+vspz+xqRLgR0XX9wkhZ3kcYqxYTK3fQDn9kwY6fbo='; script-src 'sha256-MZBFNmO60QY+hw4IkCR57uDyyHXwYFa9FDoZSNUbymw=' https://static.cloudflareinsights.com; img-src 'self'; font-src 'self'; connect-src https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()
+  Cross-Origin-Opener-Policy: same-origin
+
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/img/*
+  Cache-Control: public, max-age=604800
