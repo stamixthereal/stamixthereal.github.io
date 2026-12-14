@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-JIEAdWP4gJcqyhGjrI3bG1IHbttnm7UZett04BlYsZM='; script-src 'sha256-czH9j8aea0KDQ+mF4rh6d2EvuMCymTpM69/NS5dA2XU=' https://static.cloudflareinsights.com; img-src 'self'; font-src 'self'; connect-src https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-qpXnCtLzXS/JS4Oi9HdgCCbpPUqAv0AbsarsVsJbB+w='; script-src 'sha256-czH9j8aea0KDQ+mF4rh6d2EvuMCymTpM69/NS5dA2XU=' https://static.cloudflareinsights.com; img-src 'self'; font-src 'self'; connect-src https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Stanislav Kazanov · Director of Cybersecurity Practice</title>
 <meta name="description" content="Director of Cybersecurity Practice at Innowise, Warsaw. I build security service lines and work with clients. Speaker on security, AI governance and ESG.">
@@ -287,13 +287,15 @@ details[open] summary .c{display:none}
 .copy{height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--dark-line);background:transparent;color:var(--on-dark);font:600 14px/1 var(--sans);cursor:pointer;transition:border-color .2s}
 .copy:hover{border-color:var(--on-dark-muted)}
 @media print{
+  :root{--bg:#fff;--surface:#fff;--text:#000;--muted:#333;--line:#bbb;--tint:#f2f2f2;--accent:#000;--accent-hover:#000;--dark:#fff;--on-dark:#000;--on-dark-muted:#333;--dark-line:#bbb}
+  *,*::before,*::after{color:#000!important;text-shadow:none!important;box-shadow:none!important}
   .topbar,.skip,.video,.cta,.copy,summary,.hero::before,.hero::after,.contact::before{display:none!important}
-  body,.hero,.contact,footer{background:#fff!important;color:#000!important}
-  .hero h1,.hero .lead,.stats b,.contact h2{color:#000!important}
+  body,.hero,.contact,footer,.case{background:#fff!important}
+  .case{border:1px solid #bbb}
+  .talk-img figcaption{position:static;background:none!important;padding:6px 0 0}
+  .badge{position:static;margin-top:10px;padding:8px 0 0;border-radius:0}
+  .card,.case,.talk,.quote,.writing li,.facts,.kit-body,figure{break-inside:avoid}
   details>:not(.kit-body){display:block}
-  .case{background:#fff!important;color:#000!important;border:1px solid #bbb}
-  .case h3,.case b,.case .k,.case p,.case li span{color:#000!important}
-  .case li{border-left-color:#bbb!important}
   a{text-decoration:underline}
   .reveal{animation:none!important}
 }
@@ -350,7 +352,7 @@ details[open] summary .c{display:none}
   .quoted ul{font-size:21px;gap:4px 20px}
   .video-poster .play{width:52px;height:52px;margin:0 0 14px}
 }
-@media (max-width:420px){
+@media (max-width:480px){
   .case{padding:24px 20px}
   .case ul{gap:8px}
   .case li{padding-left:10px}
@@ -739,8 +741,8 @@ details[open] summary .c{display:none}
     <span>© 2026 Stanislav Kazanov · Warsaw</span>
     <a href="mailto:hello@stanislavkazanov.com">hello@stanislavkazanov.com</a>
   </div>
+  <p class="sr-only" role="status" id="copy-status"></p>
 </footer>
-<p class="sr-only" role="status" id="copy-status"></p>
 
 <script>document.querySelectorAll("[data-yt]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+a.dataset.yt+"?autoplay=1&rel=0";f.title=a.dataset.title;f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.tabIndex=-1;a.replaceWith(f);f.focus();});});var st=document.getElementById("copy-status");document.querySelectorAll("[data-copy]").forEach(function(b){if(!navigator.clipboard)return;var label=b.textContent;b.hidden=false;b.addEventListener("click",function(){navigator.clipboard.writeText(b.dataset.copy).then(function(){clearTimeout(b._t);b.textContent="Copied";if(st)st.textContent="Copied to clipboard";b._t=setTimeout(function(){b.textContent=label;if(st)st.textContent="";},2000);});});});(function(){var links=[].slice.call(document.querySelectorAll(".nav a"));if(!links.length||!("IntersectionObserver" in window))return;var byId={};links.forEach(function(l){byId[l.getAttribute("href").slice(1)]=l;});var alias={references:"background","outside-work":"background"};var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var id=alias[e.target.id]||e.target.id;links.forEach(function(l){l.removeAttribute("aria-current");});if(id==="top")return;var l=byId[id];if(!l)return;l.setAttribute("aria-current","true");var n=l.closest("nav");if(n&&n.scrollWidth>n.clientWidth){n.scrollTo({left:Math.max(0,l.offsetLeft-16),behavior:"smooth"});}});},{rootMargin:"-40% 0px -55% 0px"});["top","work","media","speaking","writing","background","references","outside-work","contact"].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el);});})();</script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ca57c0f9a69e497f8f3e7aef243b1814"}'></script>
