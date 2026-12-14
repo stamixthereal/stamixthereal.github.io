@@ -1,6 +1,6 @@
 /*
   Strict-Transport-Security: max-age=31536000; includeSubDomains
-  Content-Security-Policy: default-src 'none'; style-src 'sha256-BNfyyH3QTBsMU0fWzY0eOTey4Ja/0Y8YPih8mxK2cWg=' 'sha256-1+vspz+xqRLgR0XX9wkhZ3kcYqxYTK3fQDn9kwY6fbo='; script-src 'sha256-MZBFNmO60QY+hw4IkCR57uDyyHXwYFa9FDoZSNUbymw=' https://static.cloudflareinsights.com; img-src 'self'; font-src 'self'; connect-src https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'none'; style-src 'sha256-tJYySsF7FpXwXlLUuLgG9/ySb6SopPprgR/x68Nllbk=' 'sha256-1+vspz+xqRLgR0XX9wkhZ3kcYqxYTK3fQDn9kwY6fbo='; script-src 'sha256-L/TGAwlbBTldqvWJ5VfB4W5ZX3K45Ai1SuV67ukdRhs=' https://static.cloudflareinsights.com; img-src 'self'; font-src 'self'; connect-src https://cloudflareinsights.com; frame-src https://www.youtube-nocookie.com; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests
   X-Frame-Options: DENY
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
